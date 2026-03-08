@@ -1,0 +1,21 @@
+body {
+  background: #f5f7fb;
+}
+
+.property-card,
+.reservation-card {
+  border-radius: 18px;
+}
+
+.property-card {
+  min-height: 100%;
+}
+
+.reservation-card {
+  max-width: 600px;
+}
+
+.rating-box {
+  max-width: 140px;
+  margin: 0 auto;
+}

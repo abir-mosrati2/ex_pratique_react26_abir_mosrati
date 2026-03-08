@@ -1,0 +1,28 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Maison de campagne",
+      "address": "456 Chemin des Fleurs",
+      "price": 250,
+      "views": 0,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Studio en centre-ville",
+      "address": "789 Avenue du Centre",
+      "price": 800,
+      "views": 0,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Appartement vue mer",
+      "address": "12 Corniche de la Plage",
+      "price": 500,
+      "views": 0,
+      "available": false
+    }
+  ]
+}
